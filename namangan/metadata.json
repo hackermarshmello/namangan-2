@@ -1,0 +1,6 @@
+{
+  "name": "Visit Namangan",
+  "description": "Namangan turistik veb-platformasi va Visit AI ko'p tilli sayohat hamrohi: yo'l hamrohi, sun'iy intellekt rejalashtiruvchi, ertaga tayyor atelye, kesishgan keshbek va turizm analitikasi.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
